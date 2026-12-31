@@ -10,12 +10,12 @@ L’algorithme FKM la construit en concaténant, dans l’ordre lexicographique,
 ## Le problème : une erreur d’un bit
 Un seul capteur défaillant peut donner une position très éloignée de la vraie (ici n = 6) :
 
-![Erreurs dues à un bit faux](figures/erreurs_1_bit.png)
+![Erreurs dues à un bit faux](erreurs_1_bit.png)
 
 ## La solution : un filtre cinématique
 Le moteur a une vitesse bornée : on rejette tout saut supérieur à ω_max·Δt (plus une marge de 1,5 pas) et on garde la position précédente.
 
-![Effet du filtre](figures/filtrage.png)
+![Effet du filtre](filtrage.png)
 
 Dans la simulation (n = 8, probabilité d’erreur 0,01), l’erreur maximale passe d’environ 170° à 1,5°.
 
